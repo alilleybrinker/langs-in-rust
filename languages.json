@@ -1034,5 +1034,12 @@
         "description": "A Lua-like strictly typed scripting language written in Rust",
         "stars": 5,
         "active": true
+    },
+    {
+        "name": "ViLok",
+        "url": "https://github.com/sazid63/ViLok",
+        "description": "An English-first, security-minded programming language implemented in Rust for beginners and vibe coders.",
+        "stars": 7,
+        "active": true
     }
 ]
