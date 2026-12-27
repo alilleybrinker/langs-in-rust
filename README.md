@@ -82,6 +82,7 @@ Then it can be included in this list!
 | [snow-lang] | 12 | ☀️ Active | A functional programming language |
 | [Mastermind] | 8 | ☀️ Active | A custom programming language which compiles to the well-known esolang "Brainfuck". |
 | [Adept3x] | 7 | ☀️ Active | A language designed to help maximize developer productivity and safety |
+| [ViLok] | 7 | ☀️ Active | An English-first, security-minded programming language implemented in Rust for beginners and vibe coders. |
 | [Skillet] | 5 | ☀️ Active | 🥘 Blazing-fast formula language & engine to perform calculations with familiar Excel formula syntax. |
 | [Lust] | 5 | ☀️ Active | A Lua-like strictly typed scripting language written in Rust |
 | [Lateralus] | 2 | ☀️ Active | A pipeline-native programming language with pattern matching, ADTs, type inference, borrow checking, and multiple backends (C, LLVM, WASM). |
@@ -316,3 +317,4 @@ broader than a programming language project.
 [Goblin]: https://github.com/ddonche/goblin-lang
 [Bun]: https://github.com/oven-sh/bun
 [Lust]: https://github.com/ArchangelJTW/lust-lang
+[ViLok]: https://github.com/sazid63/ViLok
