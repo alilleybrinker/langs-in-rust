@@ -1034,5 +1034,12 @@
         "description": "A Lua-like strictly typed scripting language written in Rust",
         "stars": 5,
         "active": true
+    },
+    {
+        "name": "Gandr",
+        "url": "https://github.com/gabrielandre-math/gandr",
+        "description": "A programming language in Portuguese for learning algorithms, object orientation and data structures",
+        "stars": 1,
+        "active": true
     }
 ]
