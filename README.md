@@ -87,6 +87,7 @@ Then it can be included in this list!
 | [Lateralus] | 2 | ☀️ Active | A pipeline-native programming language with pattern matching, ADTs, type inference, borrow checking, and multiple backends (C, LLVM, WASM). |
 | [rusch] | 2 | ☀️ Active | Minimal Scheme implemented in Rust |
 | [Goblin] | 2 | ☀️ Active | Goblin programming language |
+| [Gandr] | 1 | ☀️ Active | A programming language in Portuguese for learning algorithms, object orientation and data structures |
 | [GLang] | 0 | ☀️ Active | 🐶 Dog based, easy to learn language for complete beginners. |
 | [Rak] | 0 | ☀️ Active | A general purpose programming language mainly made for cyber security usage. |
 | [Move] | 2,284 | 🌙 Inactive | None |
@@ -316,3 +317,4 @@ broader than a programming language project.
 [Goblin]: https://github.com/ddonche/goblin-lang
 [Bun]: https://github.com/oven-sh/bun
 [Lust]: https://github.com/ArchangelJTW/lust-lang
+[Gandr]: https://github.com/gabrielandre-math/gandr
